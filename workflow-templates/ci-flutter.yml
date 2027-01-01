@@ -278,7 +278,7 @@ jobs:
 
       - name: Set up Node.js
         if: ${{ !cancelled() }}
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1  # actions/setup-node@v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # actions/setup-node@v7.2.0
         with:
           node-version: ${{ env.NODE_VERSION }}
           package-manager-cache: false
@@ -418,7 +418,7 @@ jobs:
       - name: Mint a read-only token for SoutienScolaireApp/contracts
         if: steps.changes.outputs.code == 'true'
         id: contracts-token
-        uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510  # actions/create-github-app-token@v3.3.0
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e  # actions/create-github-app-token@v3.5.0
         with:
           client-id: ${{ vars.CONTRACTS_READER_APP_CLIENT_ID }}
           private-key: ${{ secrets.CONTRACTS_READER_APP_PRIVATE_KEY }}
